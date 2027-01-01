@@ -18,5 +18,5 @@ button{font:inherit;color:inherit;border:0;background:#fff;cursor:pointer;min-he
 <div class="panel"><div class="aksi"><button id="b-keliling" aria-pressed="false">Keliling area kerja</button><button id="b-naik" aria-pressed="false">Naik turun Z</button><button id="b-stop" disabled>Berhenti</button></div>
 <div class="geser"><label>X<span class="nil"><span id="nx">265</span> / <span id="mx">530</span> mm</span><input id="sx" type="range" min="0" max="530" value="265"></label><label>Y<span class="nil"><span id="ny">265</span> / <span id="my">530</span> mm</span><input id="sy" type="range" min="0" max="530" value="265"></label><label>Z<span class="nil"><span id="nz">60</span> / <span id="mz">120</span> mm</span><input id="sz" type="range" min="0" max="120" value="60"></label></div></div>
 <script>window.AMBIL=async v=>{const r=await fetch("data-"+v+".bin");if(!r.ok)throw Error(r.status);return new Uint8Array(await r.arrayBuffer())}</script>
-<script src="sim.js"></script>
+<script src="sim.js?v=2"></script>
 </body></html>
