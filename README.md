@@ -15,7 +15,7 @@ Desain mesin CNC router dari Urban Creator: rangka C-beam 4080, rel HGR15, plat 
 - `BOM.xlsx`: daftar part
 - `model-*.step`: model 3D, dengan Z ballscrew SFU1204 atau leadscrew T10
 - `dxf/`: plat untuk dipotong, satu file per plat, ditambah satu lembar gabungan
-- `stl/`: dudukan limit switch dan seat mur, cetak PETG
+- `stl/`: dudukan limit switch, cetak PETG
 - `simulasi/`: simulasi gerak di browser
 
 Jangan campur file dari dua versi, karena lubang platnya berbeda.
