@@ -1,0 +1,16 @@
+CNC C-beam 4080 ballscrew
+Hak cipta 2027 Urban Creator, https://urbancreator.id
+
+File desain ini dibagikan dengan lisensi Creative Commons
+Atribusi-NonKomersial-BerbagiSerupa 4.0 Internasional (CC BY-NC-SA 4.0).
+https://creativecommons.org/licenses/by-nc-sa/4.0/deed.id
+
+Singkatnya: boleh dipakai, diubah, dan dibagikan gratis dengan menyebut
+Urban Creator. File desain dan turunannya tidak boleh dijual, dan turunannya
+dibagikan dengan lisensi yang sama.
+
+Mesin ini belum pernah dibuat. Semua ukuran dan kekuatannya hitungan. File
+diberikan apa adanya, tanpa jaminan. Pemakaian menjadi tanggung jawab pemakai.
+
+Folder simulasi memakai three.js dan fflate, keduanya berlisensi MIT
+(lihat simulasi/lisensi-pustaka.txt).
